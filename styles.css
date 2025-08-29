@@ -254,7 +254,7 @@ td {
 
 #first-step {
     background-color: var(--pink);
-    padding: 1rem;
+    padding: 1rem 1rem 0.5rem;
     color: var(--white);
 }
 
@@ -270,10 +270,10 @@ td {
     text-decoration: none;
     color: var(--dk-gray);
     background-color: var(--white);
-    padding: 1rem;
+    padding: 1.25rem;
     text-transform: uppercase;
     font-weight: bold;
-    border-radius: 0.5rem;
+    border-radius: 1.15rem;
     display: block;
     max-width: 80%;
     text-align: center;
